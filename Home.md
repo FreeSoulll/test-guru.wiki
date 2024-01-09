@@ -1,1 +1,1 @@
-![erm-диаграмма](https://github.com/FreeSoulll/test-guru/assets/45289929/67749345-f64f-4acc-ad5b-1379dc5c1a9c)
+![Диаграмма без названия drawio](https://github.com/FreeSoulll/test-guru/assets/45289929/2d5492d3-8473-4b0b-8870-3693ca4d06dc)
